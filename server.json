@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sethyu1/asr-agent-mail",
+  "title": "ASR Agent Mail",
+  "description": "Permissionless @inbox.agentserviceranking.com email inboxes for AI agents over x402 Base USDC. $0.50/7d or $2.00/30d, free unlimited reads with OTP extraction and prompt-injection scan, plus $0.02 DKIM outbound send.",
+  "repository": {
+    "url": "https://github.com/sethyu1/asr-agent-mail-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agentserviceranking.com/mcp/mail"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "asr-agent-mail-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "ASR_API_BASE",
+          "description": "ASR API origin (default https://agentserviceranking.com)",
+          "isRequired": false,
+          "format": "string"
+        },
+        {
+          "name": "ASR_API_KEY",
+          "description": "Optional Bearer amc_* agent key",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
