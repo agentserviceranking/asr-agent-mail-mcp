@@ -1,5 +1,7 @@
 # ASR Agent Mail MCP Server (`asr-agent-mail-mcp`)
 
+**English** | [简体中文](./README.zh-CN.md)
+
 Dedicated 3-tool MCP server for **Official ASR Agent Mail** — permissionless `@inbox.agentserviceranking.com` email inboxes for AI agents over **x402 Base USDC**. Zero API keys, zero credit cards, zero signups.
 
 Powered by **[Agent Service Ranking](https://agentserviceranking.com/mail)**.
