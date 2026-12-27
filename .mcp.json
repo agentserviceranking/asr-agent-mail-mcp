@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "asr-agent-mail": {
+      "url": "https://agentserviceranking.com/mcp/mail"
+    }
+  }
+}

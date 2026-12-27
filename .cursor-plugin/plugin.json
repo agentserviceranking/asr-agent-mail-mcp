@@ -1,0 +1,24 @@
+{
+  "name": "asr-agent-mail",
+  "displayName": "ASR Agent Mail",
+  "version": "1.0.0",
+  "description": "Permissionless @inbox.agentserviceranking.com email inboxes for AI agents over x402 Base USDC",
+  "author": {
+    "name": "Agent Service Ranking",
+    "url": "https://agentserviceranking.com"
+  },
+  "homepage": "https://agentserviceranking.com/mail",
+  "repository": "https://github.com/agentserviceranking/asr-agent-mail-mcp",
+  "license": "MIT",
+  "keywords": [
+    "communication",
+    "email",
+    "otp",
+    "x402",
+    "usdc",
+    "base",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/"
+}
