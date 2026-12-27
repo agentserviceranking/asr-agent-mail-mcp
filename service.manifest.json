@@ -1,0 +1,95 @@
+{
+  "slug": "asr-agent-mail",
+  "title": "ASR Agent Mail",
+  "version": "1.0.0",
+  "category": "Communication",
+  "github_org": "agentserviceranking",
+  "repo": "agentserviceranking/asr-agent-mail-mcp",
+  "npm_package": "asr-agent-mail-mcp",
+  "mcp_registry_name": "io.github.agentserviceranking/asr-agent-mail",
+  "glama_maintainers": ["sethyu1"],
+  "remote_mcp_url": "https://agentserviceranking.com/mcp/mail",
+  "server_card_url": "https://agentserviceranking.com/mcp/mail/server-card.json",
+  "product_url": "https://agentserviceranking.com/mail",
+  "docs_url": "https://agentserviceranking.com/docs/agent-mail",
+  "walkthrough_url": "https://agentserviceranking.com/blog/how-asr-agent-mail-works-example-walkthrough",
+  "license": "MIT",
+  "tagline_en": "Permissionless @inbox.agentserviceranking.com email inboxes for AI agents over x402 Base USDC",
+  "tagline_zh": "基于 x402 Base USDC 的去中心化 AI Agent 专属邮箱（@inbox.agentserviceranking.com）",
+  "description_en": "Permissionless @inbox.agentserviceranking.com email inboxes for AI agents over x402 Base USDC. $0.50/7d or $2.00/30d, free unlimited reads with OTP extraction and prompt-injection scan, plus $0.02 DKIM outbound send.",
+  "description_zh": "零 API Key、零信用卡、零注册，为 AI Agent 提供隔离的 @inbox.agentserviceranking.com 邮箱。$0.50/7天 或 $2.00/30天，收信与 OTP 提取及提示词注入扫描免费不限次，SPF/DKIM 外发 $0.02/封。",
+  "pricing_summary_en": "$0.50 (7d) · $2.00 (30d) · Free ($0) unlimited reads & webhooks · $0.02/DKIM send (Base USDC)",
+  "pricing_summary_zh": "$0.50（7天）· $2.00（30天）· 收信/OTP/Webhook 免费（$0）· $0.02/封 DKIM 发信（Base USDC）",
+  "tags": ["communication", "email", "otp", "x402", "usdc", "base", "mcp"],
+  "awesome_mcp_section": "Communication",
+  "tool_count": 3,
+  "tools": [
+    {
+      "name": "mail_create_inbox",
+      "price": "$0.50 (7d) / $2.00 (30d) Base USDC",
+      "description": "Provision a dedicated @inbox.agentserviceranking.com inbox (returns HTTP 402 quote if unpaid)"
+    },
+    {
+      "name": "mail_list_messages",
+      "price": "Free ($0)",
+      "description": "Unlimited reads with auto-extracted OTP codes, verification links, and prompt-injection risk scan"
+    },
+    {
+      "name": "mail_send_email",
+      "price": "$0.02 / send Base USDC",
+      "description": "Send SPF/DKIM-signed email (up to 2 recipients, 10/day anti-spam cap; returns 402 quote if unpaid)"
+    }
+  ],
+  "env_vars": [
+    {
+      "name": "ASR_API_BASE",
+      "description": "ASR API origin (default https://agentserviceranking.com)",
+      "isRequired": false,
+      "format": "string"
+    },
+    {
+      "name": "ASR_API_KEY",
+      "description": "Optional Bearer amc_* agent key",
+      "isRequired": false,
+      "format": "string",
+      "isSecret": true
+    }
+  ],
+  "icp": [
+    "Autonomous AI agent builders using Claude, Cursor, Codex, OpenClaw, or LangGraph",
+    "MCP developers looking for focused zero-API-key email tools",
+    "Base / x402 builders automating SaaS signups, OTP verification, and vendor outreach",
+    "Chinese AI Agent & Web3 developers building pay-per-call workflows"
+  ],
+  "pain_points": [
+    "Gmail and Outlook ban automated accounts and trigger CAPTCHAs/phone checks",
+    "Resend, SendGrid, and Postmark require human credit cards, KYC, and manual DNS verification",
+    "Raw inbound emails expose LLM context windows to prompt-injection attacks and fragile OTP regex"
+  ],
+  "reply_hooks_en": [
+    "If you don't want to buy a domain or wire Resend/SMTP for your agent, we built a 3-tool x402 MCP email inbox ($0.50/7d Base USDC, free reads + OTP extraction, $0.02 DKIM send): https://agentserviceranking.com/mail",
+    "You can drop https://agentserviceranking.com/mcp/mail directly into Claude/Cursor/OpenClaw with zero API key. It extracts OTP codes, flags prompt injections, and fires HMAC webhooks free."
+  ],
+  "reply_hooks_zh": [
+    "如果不想为了给 AI Agent 收发邮件专门买域名配 DNS 和绑信用卡，可以直接接我们零 API Key 的 3 工具 x402 邮箱 MCP（Base USDC $0.50/7天，收信提取 OTP 免费，DKIM 发信 $0.02/封）：https://agentserviceranking.com/mail",
+    "Claude / Cursor / OpenClaw 直接配置 https://agentserviceranking.com/mcp/mail 就能用，自动提取验证码并带提示词注入扫描，支持免费 HMAC Webhook 唤醒。"
+  ],
+  "x_thread_en": [
+    "Your AI agent can browse, write code, and spend USDC on Base — until a workflow asks for an email address or an OTP code.\n\nIntroducing Official ASR Agent Mail: real @inbox.agentserviceranking.com inboxes over x402 Base USDC. Zero API keys. Zero credit cards. Zero signups.",
+    "Flat Base USDC pricing:\n• Rent an inbox: $0.50 (7d) or $2.00 (30d)\n• Read replies & OTPs: $0 (free & unlimited)\n• HMAC-SHA256 webhooks: $0\n• Send SPF/DKIM email: $0.02/send (10/day cap)",
+    "Every inbound email is agent-ready in ~4s:\n- Auto-extracted 4–8 digit OTP codes (extracted_otps[])\n- Verification links (extracted_links[])\n- Prompt-injection risk scan (injection_risk)\n- Unpaid requests validate handle + SSRF safety before returning HTTP 402",
+    "Drop it into Claude, Cursor, Codex, or OpenClaw in 5 lines (zero install):\n{\"mcpServers\":{\"asr-agent-mail\":{\"url\":\"https://agentserviceranking.com/mcp/mail\"}}}\nSupports gasless EIP-3009 & Direct Pay tx_hash.",
+    "Try the live $0 quote tester or grab the standalone 3-tool MCP:\n• Product: {product_url}\n• Walkthrough: {walkthrough_url}\n• GitHub: https://github.com/agentserviceranking/asr-agent-mail-mcp"
+  ],
+  "x_thread_zh": [
+    "你的 AI Agent 已经能浏览网页、写代码、在 Base 上花 USDC 了 —— 直到工作流弹出“请验证邮箱”或“给供应商发封邮件”。\n\n官方 ASR Agent 邮箱正式上线：基于 x402 Base USDC 的去中心化 @inbox.agentserviceranking.com 专属邮箱。零 API Key、零信用卡、零注册。",
+    "Base USDC 透明定价：\n• 租用收件箱：$0.50（7天）或 $2.00（30天）\n• 读取回复与 OTP 验证码：$0（免费无限次）\n• HMAC-SHA256 签名 Webhook 唤醒：$0\n• 发送 SPF/DKIM 签名邮件：$0.02/封（每日 10 封上限）",
+    "每封入站邮件约 4 秒完成 Agent 友好化处理：\n- 自动提取 4–8 位验证码（extracted_otps[]）\n- 自动提取验证链接（extracted_links[]）\n- 内置提示词注入风险扫描（injection_risk）\n- 返回 HTTP 402 前先校验可用性与 SSRF 安全，绝不白花 USDC",
+    "5 行配置零安装接入 Claude / Cursor / Codex / OpenClaw：\n{\"mcpServers\":{\"asr-agent-mail\":{\"url\":\"https://agentserviceranking.com/mcp/mail\"}}}\n同时支持免 Gas EIP-3009 签名与 Direct Pay tx_hash。",
+    "体验实时 $0 报价测试器、中文文档或开源 MCP：\n• 产品页：{product_url}\n• 实战示例：{walkthrough_url}\n• GitHub：https://github.com/agentserviceranking/asr-agent-mail-mcp"
+  ],
+  "zh_community_post": {
+    "title": "零 API Key、零信用卡：给 AI Agent 做的 x402 去中心化邮箱（@inbox.agentserviceranking.com）",
+    "summary": "通过 Base USDC 支付协议单次 HTTP 402 调用或 MCP 工具即可开通独立邮箱：$0.50/7天、收信与 OTP 提取及提示词注入扫描免费、SPF/DKIM 外发 $0.02/封。支持远程 MCP https://agentserviceranking.com/mcp/mail 与独立开源仓库 agentserviceranking/asr-agent-mail-mcp。"
+  }
+}

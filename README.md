@@ -29,7 +29,7 @@ Discovery server card: `https://agentserviceranking.com/mcp/mail/server-card.jso
   "mcpServers": {
     "asr-agent-mail": {
       "command": "npx",
-      "args": ["-y", "github:sethyu1/asr-agent-mail-mcp"]
+      "args": ["-y", "github:agentserviceranking/asr-agent-mail-mcp"]
     }
   }
 }

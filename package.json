@@ -8,10 +8,10 @@
   "homepage": "https://agentserviceranking.com/mail",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sethyu1/asr-agent-mail-mcp.git"
+    "url": "git+https://github.com/agentserviceranking/asr-agent-mail-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/sethyu1/asr-agent-mail-mcp/issues"
+    "url": "https://github.com/agentserviceranking/asr-agent-mail-mcp/issues"
   },
   "keywords": [
     "mcp",
@@ -23,7 +23,7 @@
     "base",
     "agentserviceranking"
   ],
-  "mcpName": "io.github.sethyu1/asr-agent-mail",
+  "mcpName": "io.github.agentserviceranking/asr-agent-mail",
   "bin": {
     "asr-agent-mail-mcp": "./dist/stdio.js"
   },
