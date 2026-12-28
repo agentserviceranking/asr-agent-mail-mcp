@@ -15,6 +15,9 @@
     "email",
     "otp",
     "x402",
+    "micropayments",
+    "pay-per-call",
+    "on-chain-payments",
     "usdc",
     "base",
     "mcp"
